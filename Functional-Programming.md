@@ -1,0 +1,1 @@
+Functional programming is that idea that codebasis should be kept as simple as possible while still accomplishing their purposes. The way functional programming handles is through abstraction. Abstraction is when
