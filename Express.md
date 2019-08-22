@@ -1,0 +1,1 @@
+Express routing creates endpoints with URI's to respond to client requests. You can use routing methods like post, get and put to handle requests. These methods are also called handler functions and get called when a request points to a specific endpoint.
