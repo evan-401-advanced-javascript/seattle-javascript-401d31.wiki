@@ -1,1 +1,1 @@
-WIP
+Hash tables are a data structure that use key value pairs. Hash table are designed to allow you to use the lookup speed of o(1) as using a key with your value allows you to quickly find the value that you stored. One great use of hash tables is to check a set of duplicates for duplicate values. Because hash tables will store a duplicate value in the same place each time you can easily see if that value has occurred before. The drawback of this is that if you do not prepare to hand these collisions then you will end up overwriting the original data.  
