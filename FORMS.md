@@ -1,1 +1,1 @@
-WIP
+Forms are a key part for allowing users to interact with websites. They allow user to enter information in places like the login page of the website or for the creation of the users account. Using react you can use components to control how the form performs.
